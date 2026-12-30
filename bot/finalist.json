@@ -1,0 +1,34 @@
+{
+  "params": {
+    "family": "L1",
+    "tf": "1h",
+    "K": 2,
+    "choose": "deep",
+    "expiry": 48,
+    "entry": "E0",
+    "stop": "S2",
+    "exit": "X2",
+    "regime": "up",
+    "sma": 50,
+    "slope": 20,
+    "min_risk_mult": 2.0,
+    "filter": null
+  },
+  "selected_from": "b2s",
+  "design": "2021-01-01..2023-12-31",
+  "design_stats": {
+    "n": 102,
+    "t06": 1.534874093998868,
+    "net06": 0.20698933857336688,
+    "grossR": 0.32307366414655975,
+    "rndR": 0.16881681129494183,
+    "one_n": 60,
+    "one_net06": 0.14006980686890694
+  },
+  "fixed": {
+    "atr_len": 14,
+    "stop_buffer": 0.0002,
+    "cost_in_risk_filter": 0.001,
+    "lots": 2
+  }
+}
