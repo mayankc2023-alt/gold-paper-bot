@@ -212,7 +212,7 @@ def trend_benchmark(Ds, fund):
 
 def account(T, flag=None):
     if not len(T):
-        return dict(trades=0, open=0, wins=0, net_R=0.0, inr=0.0, funding_inr=0.0)
+        return dict(trades=0, open=0, wins=0, net_R=0.0, inr=0, funding_inr=0)
     S = T if flag is None else T[T[flag]]
     net = S.gross_R - S.cost_R - S.funding_R
     closed = S.status == "closed"

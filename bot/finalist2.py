@@ -57,6 +57,8 @@ def run2(D, p, start, end):
     ents = entries2(X, c, rows, p["expiry"])
     a = np.datetime64(start)
     ents = [e for e in ents if X.gday.values[e["entry_min"]] >= a]
+    if not ents:                       # no trades yet (e.g. paper trading has just started)
+        return pd.DataFrame()
     reg = F.daily_regime(X, p["sma"], p["slope"])
     S = dict(piv=(np.array([0]), np.array([0]), np.array([0.0])))
     t = m1x.trades(X, S, ents, p["stop"], p["exit"], reg, min_risk_mult=p["min_risk_mult"])
