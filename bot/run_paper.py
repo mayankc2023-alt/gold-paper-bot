@@ -67,6 +67,9 @@ def update_data(now_utc, feed):
         new = feed.candles(a, end, pair=PAIR)
         df = pd.concat([df, new]) if len(df) else new.copy()
         df["t"] = pd.to_datetime(df["t"])
+        for col in ("o", "h", "l", "c", "v"):          # an empty batch (market closed) must not turn prices into text
+            df[col] = pd.to_numeric(df[col], errors="coerce")
+        df = df.dropna(subset=["o", "h", "l", "c"])
         df = df.drop_duplicates("t").sort_values("t").reset_index(drop=True)
         df.to_csv(os.path.join(DATA, "m1.csv.gz"), index=False)
     df["t"] = pd.to_datetime(df["t"])
@@ -90,7 +93,8 @@ def to_engine(df):
     """DataFrame (UTC) -> engine.Data with New York standard time, like the backtest files."""
     t = (df.t - pd.Timedelta(hours=CFG["est_offset_h"])).values.astype("datetime64[m]")
     f = tempfile.NamedTemporaryFile(suffix=".npz", delete=False); f.close()
-    np.savez(f.name, t=t, o=df.o.values, h=df.h.values, l=df.l.values, c=df.c.values)
+    np.savez(f.name, t=t, o=df.o.values.astype(float), h=df.h.values.astype(float),
+             l=df.l.values.astype(float), c=df.c.values.astype(float))
     D = E.Data(f.name); os.unlink(f.name)
     return D
 
