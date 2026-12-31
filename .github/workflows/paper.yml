@@ -2,7 +2,7 @@ name: gold-paper
 
 on:
   schedule:
-    - cron: "7 * * * *"      # every hour at minute 7 (GitHub may start it a few minutes late)
+    - cron: "7,37 * * * *"   # twice an hour; GitHub sometimes skips scheduled runs, and missed runs are replayed anyway
   workflow_dispatch: {}       # lets you press "Run workflow" by hand
 
 permissions:
