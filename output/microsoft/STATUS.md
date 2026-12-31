@@ -1,5 +1,5 @@
 # Microsoft paper trading (MSFT, simulation only)
-Updated 2026-12-31 01:30 UTC (31 Dec 07:00 IST) - last price 462.17 - funding now 0.0000%/4h (next est. 0.0000%)
+Updated 2026-12-31 08:33 UTC (31 Dec 14:03 IST) - last price 462.17 - funding now 0.0000%/4h (next est. 0.0000%)
 Paper start 2026-12-31 - virtual capital Rs 500,000 - Rs 5,000 risked per C1 trade
 
 | Strategy | Trades | Open | Lot-1 wins | Net R | P&L (Rs) | Funding paid (Rs) |

@@ -1,12 +1,12 @@
 # Paper trading dashboard (simulation only)
-Updated 2026-12-31 01:30 UTC (31 Dec 07:00 IST) - paper start 2026-12-31 - Rs 5,000 risked per trade, each market scored separately
+Updated 2026-12-31 08:33 UTC (31 Dec 14:03 IST) - paper start 2026-12-31 - Rs 5,000 risked per trade, each market scored separately
 
 | Market | Last price | C1 trades | Open | C1 net R | C1 P&L (Rs) | One-at-a-time P&L (Rs) | Trend-hold P&L (Rs) | Working orders | Funding now |
 |---|---|---|---|---|---|---|---|---|---|
-| [gold](gold/STATUS.md) | 3,531.78 | 0 | 0 | +0.00 | +0 | +0 | +0 | 0 | 0.0072% |
-| [silver](silver/STATUS.md) | 40.48 | 0 | 0 | +0.00 | +0 | +0 | +0 | 0 | 0.0098% |
-| [oil](oil/STATUS.md) | 78.82 | 0 | 0 | +0.00 | +0 | +0 | +0 | 0 | none |
-| [copper](copper/STATUS.md) | 5.50 | 0 | 0 | +0.00 | +0 | +0 | +0 | 0 | none |
+| [gold](gold/STATUS.md) | 3,573.35 | 0 | 0 | +0.00 | +0 | +0 | +0 | 0 | 0.0016% |
+| [silver](silver/STATUS.md) | 42.39 | 0 | 0 | +0.00 | +0 | +0 | +0 | 2 | none |
+| [oil](oil/STATUS.md) | 80.19 | 0 | 0 | +0.00 | +0 | +0 | +0 | 0 | none |
+| [copper](copper/STATUS.md) | 6.13 | 0 | 0 | +0.00 | +0 | +0 | +0 | 3 | none |
 | [apple](apple/STATUS.md) | 339.98 | 0 | 0 | +0.00 | +0 | +0 | +0 | 0 | none |
 | [nvidia](nvidia/STATUS.md) | 136.67 | 0 | 0 | +0.00 | +0 | +0 | +0 | 0 | none |
 | [microsoft](microsoft/STATUS.md) | 462.17 | 0 | 0 | +0.00 | +0 | +0 | +0 | 0 | none |

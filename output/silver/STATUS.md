@@ -1,5 +1,5 @@
 # Silver paper trading (B-XAG_USDT, simulation only)
-Updated 2026-12-31 01:30 UTC (31 Dec 07:00 IST) - last price 40.48 - funding now 0.0098%/4h (next est. 0.0083%)
+Updated 2026-12-31 08:33 UTC (31 Dec 14:03 IST) - last price 42.39 - funding now 0.0000%/4h (next est. 0.0000%)
 Paper start 2026-12-31 - virtual capital Rs 500,000 - Rs 5,000 risked per C1 trade
 
 | Strategy | Trades | Open | Lot-1 wins | Net R | P&L (Rs) | Funding paid (Rs) |
@@ -9,7 +9,10 @@ Paper start 2026-12-31 - virtual capital Rs 500,000 - Rs 5,000 risked per C1 tra
 | Trend-hold benchmark | - | flat | - | - | +0 | incl. |
 
 ## Working buy orders (waiting for price to come down)
-None right now.
+| Breakout (NY) | Buy limit | Stop | Planned risk | Risk filter ok | Trend up | Hours left |
+|---|---|---|---|---|---|---|
+| 2026-12-30 21:59:00 | 41.50 | 40.21 | 1.29 | yes | no (skip) | 43 |
+| 2026-12-30 22:59:00 | 41.50 | 40.21 | 1.29 | yes | no (skip) | 43 |
 
 ## Open positions
 None.
