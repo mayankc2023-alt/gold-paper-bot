@@ -1,5 +1,5 @@
 # Copper paper trading (B-COPPER_USDT, simulation only)
-Updated 2026-12-31 22:37 UTC (01 Jan 04:07 IST) - last price 6.03 - funding now 0.0000%/4h (next est. 0.0000%)
+Updated 2027-01-01 03:44 UTC (01 Jan 09:14 IST) - last price 6.05 - funding now 0.0000%/4h (next est. 0.0000%)
 Paper start 2026-12-31 - virtual capital Rs 500,000 - Rs 5,000 risked per C1 trade
 
 | Strategy | Trades | Open | Lot-1 wins | Net R | P&L (Rs) | Funding paid (Rs) |
@@ -11,8 +11,8 @@ Paper start 2026-12-31 - virtual capital Rs 500,000 - Rs 5,000 risked per C1 tra
 ## Working buy orders (waiting for price to come down)
 | Breakout (NY) | Buy limit | Stop | Planned risk | Risk filter ok | Trend up | Hours left |
 |---|---|---|---|---|---|---|
-| 2026-12-30 22:59:00 | 5.32 | 5.25 | 0.07 | yes | no (skip) | 30 |
-| 2026-12-30 23:59:00 | 5.32 | 5.25 | 0.07 | yes | no (skip) | 31 |
+| 2026-12-30 22:59:00 | 5.32 | 5.25 | 0.07 | yes | no (skip) | 25 |
+| 2026-12-30 23:59:00 | 5.32 | 5.25 | 0.07 | yes | no (skip) | 26 |
 
 ## Open positions
 None.
