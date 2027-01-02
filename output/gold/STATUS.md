@@ -1,5 +1,5 @@
 # Gold paper trading (B-XAU_USDT, simulation only)
-Updated 2027-01-02 01:57 UTC (02 Jan 07:27 IST) - last price 3,566.48 - funding now 0.0000%/4h (next est. 0.0000%)
+Updated 2027-01-02 09:00 UTC (02 Jan 14:30 IST) - last price 3,563.03 - funding now 0.0000%/4h (next est. 0.0000%)
 Paper start 2026-12-31 - virtual capital Rs 500,000 - Rs 5,000 risked per C1 trade
 
 | Strategy | Trades | Open | Lot-1 wins | Net R | P&L (Rs) | Funding paid (Rs) |
