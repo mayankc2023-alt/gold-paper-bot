@@ -1,5 +1,5 @@
 # Oil paper trading (B-CL_USDT, simulation only)
-Updated 2027-01-01 20:49 UTC (02 Jan 02:19 IST) - last price 82.45 - funding now 0.0053%/4h (next est. 0.0139%)
+Updated 2027-01-02 01:57 UTC (02 Jan 07:27 IST) - last price 86.91 - funding now 0.0444%/4h (next est. 0.0393%)
 Paper start 2026-12-31 - virtual capital Rs 500,000 - Rs 5,000 risked per C1 trade
 
 | Strategy | Trades | Open | Lot-1 wins | Net R | P&L (Rs) | Funding paid (Rs) |
@@ -11,11 +11,11 @@ Paper start 2026-12-31 - virtual capital Rs 500,000 - Rs 5,000 risked per C1 tra
 ## Working buy orders (waiting for price to come down)
 | Breakout (NY) | Buy limit | Stop | Planned risk | Risk filter ok | Trend up | Hours left |
 |---|---|---|---|---|---|---|
-| 2026-12-31 09:59:00 | 77.14 | 76.31 | 0.83 | yes | no (skip) | 19 |
-| 2026-12-31 10:59:00 | 77.14 | 76.31 | 0.83 | yes | no (skip) | 20 |
-| 2027-01-01 12:59:00 | 80.65 | 80.33 | 0.32 | yes | no (skip) | 45 |
-| 2027-01-01 14:59:00 | 80.65 | 80.33 | 0.32 | yes | no (skip) | 47 |
-| 2027-01-01 15:48:00 | 77.14 | 76.31 | 0.83 | yes | no (skip) | 48 |
+| 2026-12-31 09:59:00 | 77.14 | 76.31 | 0.83 | yes | no (skip) | 18 |
+| 2026-12-31 10:59:00 | 77.14 | 76.31 | 0.83 | yes | no (skip) | 19 |
+| 2027-01-01 12:59:00 | 80.65 | 80.33 | 0.32 | yes | no (skip) | 44 |
+| 2027-01-01 14:59:00 | 80.65 | 80.33 | 0.32 | yes | no (skip) | 46 |
+| 2027-01-01 15:59:00 | 77.14 | 76.31 | 0.83 | yes | no (skip) | 47 |
 
 ## Open positions
 None.
